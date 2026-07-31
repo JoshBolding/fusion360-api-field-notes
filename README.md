@@ -13,7 +13,7 @@ The most recent session these notes enabled went from an empty document to a mod
 **AI coding agents.** This folder doubles as a drop-in skill for Claude Code:
 
 ```
-git clone <this repo> ~/.claude/skills/fusion360-api
+git clone https://github.com/JoshBolding/fusion360-api-field-notes ~/.claude/skills/fusion360-api
 ```
 
 The [SKILL.md](SKILL.md) wires the notes into any session that touches the Fusion API. Not a Claude user? It is all plain markdown; paste the relevant file into whatever context window your agent reads. The whole point is to stop each new session from rediscovering the same bugs.
